@@ -6,7 +6,7 @@ void main()
 	int *p=A;
 	for(i=0;i<10;i++)
 	{
-		printf("%d", A[i]);
+		printf("%d ", A[i]);
 		printf("%d\n", *p++);
 	}
 }
